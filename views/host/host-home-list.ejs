@@ -33,8 +33,8 @@
                 </span>
                 <span class="ml-2 text-gray-500 text-sm">(<%= home.rating %>/5)</span>
               </div>
-              <button class="p-2 bg-blue-500 text-white">Edit</button>
-              <button class="p-2 bg-red-500 text-white">Delete</button>
+              <a href="/host/edit-home/<%= home.id%>/?editing=true" class="p-2 bg-blue-500 text-white">Edit</a>
+              <form action="/host/delete-home/<%= home.id %>" method="POST"><button class="p-2 bg-red-500 text-white">Delete</button></form>
             </div>
           </div>
         <% }) %>
